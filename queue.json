@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "name": "rz-list-stay-c1",
+    "at": "2026-12-10T02:30:00Z",
+    "to": [
+      "thesafiyaakhtar-instagram",
+      "rukiyezara-linkedin"
+    ],
+    "caption": "On the big apps your stay is one of 10,000 \u2014 a thumbnail and a price.\n\nRukiye Zara is curated. We review every stay by hand and list the ones with real character. If yours fits, you get featured and take direct bookings \u2014 your page, your guests, your name.\n\nDM \"LIST\" and we'll tell you if it's a fit.\n\n#homestayindia #boutiquestays #directbookings #homestaybusiness #strindia #curatedstays #indiatravel",
+    "media_urls": [
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1795938137/social/rukiyezara/slide-01-1795938131.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1795938140/social/rukiyezara/slide-02-1795938138.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1795938151/social/rukiyezara/slide-03-1795938140.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1795938166/social/rukiyezara/slide-04-1795938151.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1795938168/social/rukiyezara/slide-05-1795938166.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1795938172/social/rukiyezara/slide-06-1795938168.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1795938174/social/rukiyezara/slide-07-1795938172.png"
+    ],
+    "brand": "rukiyezara",
+    "pushed": {}
+  }
+]
