@@ -1,0 +1,22 @@
+{
+  "organization_id": "6b05701b2a12a5125525db10",
+  "channels": {
+    "youtube": {
+      "id": "6b0afea78541f09ecbd54828",
+      "name": "Safiya Akhtar",
+      "service": "youtube"
+    },
+    "linkedin": {
+      "id": "6b0afddc8541f09ecbd53e30",
+      "name": "rukiyezara",
+      "service": "linkedin"
+    },
+    "instagram": {
+      "id": "6b0afd338541f09ecbd5352a",
+      "name": "thesafiyaakhtar",
+      "service": "instagram"
+    }
+  },
+  "max_scheduled_per_channel": 4,
+  "push_window_hours": 72
+}
