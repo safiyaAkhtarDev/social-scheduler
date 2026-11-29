@@ -1,20 +1,36 @@
 {
-  "organization_id": "6b05701b2a12a5125525db10",
-  "channels": {
-    "youtube": {
-      "id": "6b0afea78541f09ecbd54828",
-      "name": "Safiya Akhtar",
-      "service": "youtube"
+  "accounts": {
+    "main": {
+      "token_env": "BUFFER_TOKEN",
+      "organization_id": "6b05701b2a12a5125525db10",
+      "channels": {
+        "thesafiyaakhtar-instagram": {
+          "id": "6b0afd338541f09ecbd5352a",
+          "service": "instagram"
+        },
+        "rukiyezara-linkedin": {
+          "id": "6b0afddc8541f09ecbd53e30",
+          "service": "linkedin"
+        },
+        "thesafiyaakhtar-youtube": {
+          "id": "6b0afea78541f09ecbd54828",
+          "service": "youtube"
+        }
+      }
     },
-    "linkedin": {
-      "id": "6b0afddc8541f09ecbd53e30",
-      "name": "rukiyezara",
-      "service": "linkedin"
-    },
-    "instagram": {
-      "id": "6b0afd338541f09ecbd5352a",
-      "name": "thesafiyaakhtar",
-      "service": "instagram"
+    "pethoomie": {
+      "token_env": "BUFFER_TOKEN_PETHOOMIE",
+      "organization_id": "6b0bb09a1880e6109ad9ca22",
+      "channels": {
+        "pethoomie-instagram": {
+          "id": "6b0bb13d8541f09ecbdecfc5",
+          "service": "instagram"
+        },
+        "safiyaakhtar-linkedin": {
+          "id": "6b0bb1878541f09ecbdeda59",
+          "service": "linkedin"
+        }
+      }
     }
   },
   "max_scheduled_per_channel": 4,

@@ -19,6 +19,7 @@ jobs:
       - name: Run scheduler
         env:
           BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
+          BUFFER_TOKEN_PETHOOMIE: ${{ secrets.BUFFER_TOKEN_PETHOOMIE }}
         run: python scheduler.py
       - name: Commit updated queue
         run: |

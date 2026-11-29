@@ -1,12 +1,12 @@
-"""Push due items from queue.json to Buffer.
+"""Push due items from queue.json to Buffer across one or more accounts.
 
 Runs on GitHub Actions on a schedule. For each item in queue.json:
  - if not already pushed and its `at` is within the push window → push to Buffer
  - respects per-channel slot cap (so Buffer free plan's 10-limit never fills)
- - marks item.pushed = {channel: buffer_post_id} on success
+ - marks item.pushed[channel_key] = {buffer_post_id, status, pushed_at}
 
-Reads secrets from env: BUFFER_TOKEN (required).
-Modifies queue.json in place.
+Each channel is mapped to an account in channels.json, which names the env var
+holding that account's token (e.g. BUFFER_TOKEN, BUFFER_TOKEN_PETHOOMIE).
 """
 
 from __future__ import annotations
@@ -94,26 +94,46 @@ mutation ($input: CreatePostInput!) {
 """.strip()
 
 
-def main() -> int:
-    token = os.environ.get("BUFFER_TOKEN")
-    if not token:
-        print("BUFFER_TOKEN missing in environment", file=sys.stderr)
-        return 2
+def build_channel_index(cfg: dict) -> dict:
+    """channel_key -> {account_name, token_env, service, id}"""
+    idx = {}
+    for account_name, account in cfg["accounts"].items():
+        token_env = account["token_env"]
+        for ch_key, ch in account["channels"].items():
+            idx[ch_key] = {
+                "account": account_name,
+                "token_env": token_env,
+                "service": ch["service"],
+                "id": ch["id"],
+            }
+    return idx
 
-    channels_cfg = json.loads(CHANNELS_FILE.read_text())
-    channels = channels_cfg["channels"]
-    max_per = channels_cfg.get("max_scheduled_per_channel", 4)
-    window_h = channels_cfg.get("push_window_hours", 72)
+
+def main() -> int:
+    cfg = json.loads(CHANNELS_FILE.read_text())
+    channel_index = build_channel_index(cfg)
+    max_per = cfg.get("max_scheduled_per_channel", 4)
+    window_h = cfg.get("push_window_hours", 72)
+
+    # Collect tokens from env, fail early if any needed one is missing
+    needed_envs = {info["token_env"] for info in channel_index.values()}
+    tokens: dict[str, str] = {}
+    for env in needed_envs:
+        val = os.environ.get(env)
+        if not val:
+            print(f"warning: {env} not set; its channels will be skipped", file=sys.stderr)
+            continue
+        tokens[env] = val
 
     queue = json.loads(QUEUE_FILE.read_text())
     now = datetime.now(timezone.utc)
     horizon = now + timedelta(hours=window_h)
 
-    pushed_this_run_by_channel: dict[str, int] = {ch: 0 for ch in channels}
+    pushed_this_run_by_channel: dict[str, int] = {}
     for item in queue:
-        for ch, info in item.get("pushed", {}).items():
+        for ch_key, info in item.get("pushed", {}).items():
             if info.get("status") == "scheduled":
-                pushed_this_run_by_channel[ch] = pushed_this_run_by_channel.get(ch, 0) + 1
+                pushed_this_run_by_channel[ch_key] = pushed_this_run_by_channel.get(ch_key, 0) + 1
 
     changed = False
     for item in queue:
@@ -121,23 +141,26 @@ def main() -> int:
             item["pushed"] = {}
         at_str = item["at"]
         at_dt = datetime.fromisoformat(at_str.replace("Z", "+00:00"))
-        if at_dt <= now:
-            continue
-        if at_dt > horizon:
+        if at_dt <= now or at_dt > horizon:
             continue
 
         for ch_key in item["to"]:
-            if ch_key not in channels:
-                print(f"[skip] unknown channel {ch_key}")
+            if ch_key not in channel_index:
+                print(f"[skip] {item['name']}: unknown channel {ch_key}")
                 continue
-            if ch_key in item["pushed"]:
+            if ch_key in item["pushed"] and item["pushed"][ch_key].get("status") == "scheduled":
                 continue
             if pushed_this_run_by_channel.get(ch_key, 0) >= max_per:
                 print(f"[skip] {ch_key} slot cap ({max_per}) reached")
                 continue
 
-            ch = channels[ch_key]
-            inp = build_input(ch["service"], ch["id"], item.get("caption", ""), item["media_urls"], at_str)
+            info = channel_index[ch_key]
+            token = tokens.get(info["token_env"])
+            if not token:
+                print(f"[skip] {ch_key}: {info['token_env']} missing")
+                continue
+
+            inp = build_input(info["service"], info["id"], item.get("caption", ""), item["media_urls"], at_str)
             try:
                 data = gql(token, CREATE_POST, {"input": inp})
                 res = data["createPost"]
