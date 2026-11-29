@@ -36,7 +36,7 @@
       "token_env": "BUFFER_TOKEN_LAA",
       "organization_id": "6b0bb4d0a6b62d1c2803dd46",
       "channels": {
-        "rukiyezara-youtube": {
+        "rukiyezara-guest-youtube": {
           "id": "6b0bb6438541f09ecbdf634f",
           "service": "youtube"
         },
@@ -54,6 +54,14 @@
       "token_env": "BUFFER_TOKEN_RZHOST",
       "organization_id": "6b0bb8c627eb43eef1f2f449",
       "channels": {
+        "rukiyezara-guest-instagram": {
+          "id": "6b0bbe528541f09ecbdfcae5",
+          "service": "instagram"
+        },
+        "rukiyezara-host-youtube": {
+          "id": "6b0bb9d98541f09ecbdfb2c2",
+          "service": "youtube"
+        },
         "safiyaakhtar-tech-youtube": {
           "id": "6b0bb9048541f09ecbdfa174",
           "service": "youtube"

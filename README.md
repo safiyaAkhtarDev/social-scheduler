@@ -62,7 +62,9 @@ Full channel names, so `--to` is always unambiguous across accounts:
 - `thesafiyaakhtar-youtube`
 - `pethoomie-instagram`
 - `safiyaakhtar-linkedin`
-- `rukiyezara-youtube`
+- `rukiyezara-guest-instagram`
+- `rukiyezara-guest-youtube`
+- `rukiyezara-host-youtube`
 - `littleaboveaverage-instagram`
 - `littleaboveaverage-youtube`
 - `safiyaakhtar-tech-youtube`
