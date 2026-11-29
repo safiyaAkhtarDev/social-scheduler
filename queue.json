@@ -91,7 +91,13 @@
       "https://res.cloudinary.com/dnpicitu/video/upload/v1795956493/social/tsa-airbnb-topmate-promo/tsa-airbnb-topmate-promo_2026-11-29_18-11-12-1795956473.mp4"
     ],
     "brand": "tsa-airbnb-topmate-promo",
-    "pushed": {},
+    "pushed": {
+      "thesafiyaakhtar-instagram": {
+        "buffer_post_id": "6b0c3b1bccd886702801ecb9",
+        "status": "scheduled",
+        "pushed_at": "2026-11-29T14:47:54.685343+00:00"
+      }
+    },
     "title": "I run Rukiye Zara. 5 years in short-stays, 1,600+ guest reviews."
   },
   {
@@ -105,7 +111,13 @@
       "https://res.cloudinary.com/dnpicitu/video/upload/v1795956579/social/tsa-airbnb-topmate-promo/tsa-airbnb-topmate-promo_2026-11-29_18-11-12-1795956573.mp4"
     ],
     "brand": "tsa-airbnb-topmate-promo",
-    "pushed": {},
+    "pushed": {
+      "thesafiyaakhtar-youtube": {
+        "status": "error",
+        "error": "Invalid post: YouTube posts require a title., YouTube posts require a category.",
+        "attempted_at": "2026-11-29T14:47:54.685343+00:00"
+      }
+    },
     "title": "I run Rukiye Zara. 5 years in short-stays, 1,600+ guest reviews."
   },
   {
