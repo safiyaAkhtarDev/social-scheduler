@@ -31,6 +31,34 @@
           "service": "linkedin"
         }
       }
+    },
+    "laa": {
+      "token_env": "BUFFER_TOKEN_LAA",
+      "organization_id": "6b0bb4d0a6b62d1c2803dd46",
+      "channels": {
+        "rukiyezara-youtube": {
+          "id": "6b0bb6438541f09ecbdf634f",
+          "service": "youtube"
+        },
+        "littleaboveaverage-instagram": {
+          "id": "6b0bb5c48541f09ecbdf53fc",
+          "service": "instagram"
+        },
+        "littleaboveaverage-youtube": {
+          "id": "6b0bb5788541f09ecbdf4dad",
+          "service": "youtube"
+        }
+      }
+    },
+    "rzhost": {
+      "token_env": "BUFFER_TOKEN_RZHOST",
+      "organization_id": "6b0bb8c627eb43eef1f2f449",
+      "channels": {
+        "safiyaakhtar-tech-youtube": {
+          "id": "6b0bb9048541f09ecbdfa174",
+          "service": "youtube"
+        }
+      }
     }
   },
   "max_scheduled_per_channel": 4,
