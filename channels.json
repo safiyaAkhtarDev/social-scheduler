@@ -6,7 +6,8 @@
       "channels": {
         "thesafiyaakhtar-instagram": {
           "id": "6b0afd338541f09ecbd5352a",
-          "service": "instagram"
+          "service": "instagram",
+          "reel_scheduling_type": "notification"
         },
         "rukiyezara-linkedin": {
           "id": "6b0afddc8541f09ecbd53e30",

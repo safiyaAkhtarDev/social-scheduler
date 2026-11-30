@@ -64,7 +64,8 @@ def _infer_post_type(assets: list[dict], service: str) -> str:
     return "carousel" if len(assets) > 1 else "post"
 
 
-def build_input(service: str, channel_id: str, text: str, media_urls: list[str], due_at: str) -> dict:
+def build_input(service: str, channel_id: str, text: str, media_urls: list[str], due_at: str,
+                reel_scheduling_type: str | None = None) -> dict:
     assets = [asset_for(u) for u in media_urls]
     inp = {
         "channelId": channel_id,
@@ -74,6 +75,10 @@ def build_input(service: str, channel_id: str, text: str, media_urls: list[str],
         "schedulingType": "automatic",
         "dueAt": due_at,
     }
+    # Reels on channels with reel_scheduling_type="notification" go in as Notify Me,
+    # so the user adds trending audio in the Instagram app (API posts can't).
+    if service == "instagram" and "video" in assets[0] and reel_scheduling_type:
+        inp["schedulingType"] = reel_scheduling_type
     if service == "instagram":
         inp["metadata"] = {
             "instagram": {
@@ -120,6 +125,7 @@ def build_channel_index(cfg: dict) -> dict:
                 "organization_id": account["organization_id"],
                 "service": ch["service"],
                 "id": ch["id"],
+                "reel_scheduling_type": ch.get("reel_scheduling_type"),
             }
     return idx
 
@@ -224,7 +230,8 @@ def main() -> int:
         # Push earliest-due first
         items.sort(key=lambda i: i["at"])
         for item in items[:to_push]:
-            inp = build_input(info["service"], info["id"], item.get("caption", ""), item["media_urls"], item["at"])
+            inp = build_input(info["service"], info["id"], item.get("caption", ""), item["media_urls"], item["at"],
+                              info.get("reel_scheduling_type"))
             try:
                 data = gql(token, CREATE_POST, {"input": inp})
                 res = data["createPost"]
