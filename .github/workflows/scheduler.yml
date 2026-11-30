@@ -14,6 +14,7 @@ concurrency:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   push:
@@ -30,6 +31,11 @@ jobs:
           BUFFER_TOKEN_LAA: ${{ secrets.BUFFER_TOKEN_LAA }}
           BUFFER_TOKEN_RZHOST: ${{ secrets.BUFFER_TOKEN_RZHOST }}
         run: python scheduler.py
+      - name: Alert on missed or stuck posts
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python alerts.py
       - name: Commit updated queue
         run: |
           if [[ -n "$(git status --porcelain queue.json)" ]]; then
