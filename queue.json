@@ -113,9 +113,9 @@
     "brand": "tsa-airbnb-topmate-promo",
     "pushed": {
       "thesafiyaakhtar-youtube": {
-        "status": "error",
-        "error": "Invalid post: YouTube posts require a title., YouTube posts require a category.",
-        "attempted_at": "2026-11-29T22:23:21.383511+00:00"
+        "status": "missed",
+        "reason": "Invalid post: YouTube posts require a title., YouTube posts require a category.",
+        "missed_at": "2026-11-30T05:20:06.404361+00:00"
       }
     },
     "title": "I run Rukiye Zara. 5 years in short-stays, 1,600+ guest reviews."
