@@ -166,5 +166,22 @@
     ],
     "brand": "pethoomie",
     "pushed": {}
+  },
+  {
+    "name": "ph-building-in-public-carousel",
+    "at": "2026-12-03T13:30:00Z",
+    "to": [
+      "pethoomie-instagram"
+    ],
+    "caption": "We're building something for a question nobody wants to ask: if life changes tomorrow, who knows how to look after your pet?\n\nEveryone plans for their kids' future. Almost no one plans for their pet's.\n\nPet Hoomie isn't a replacement for a dog sitter, and it isn't a way to ask your loved ones for free labour. It's for the moment someone does have to take over, in an emergency or a stressful week, and they already know exactly what's going on: the routine, the quirks, the vet, the backup.\n\nHiring a sitter and then answering 20 questions a day isn't peace of mind, especially when you're already stressed.\n\nWhat we're building:\n1. A guardian who has actually agreed, and your pet is already comfortable with them\n2. A care handbook: what they like, hate, eat, and all the little quirks\n3. A backup guardian, just in case\n\nWe're in development and building in public, nothing hidden. If your pet is your family, follow along. We're building this with you, not at you.\n\nFollow for the journey.\n\n#pethoomie #buildinpublic #petparents #startupjourney #petcare #dogmom",
+    "media_urls": [
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796023763/social/pethoomie/slide-01-1796023761.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796023766/social/pethoomie/slide-02-1796023763.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796023768/social/pethoomie/slide-03-1796023766.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796023770/social/pethoomie/slide-04-1796023768.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796023774/social/pethoomie/slide-05-1796023770.png"
+    ],
+    "brand": "pethoomie",
+    "pushed": {}
   }
 ]
