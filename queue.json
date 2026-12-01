@@ -327,5 +327,19 @@
     ],
     "brand": "pethoomie",
     "pushed": {}
+  },
+  {
+    "name": "pethoomie-repo-remembers",
+    "at": "2026-12-02T15:30:00Z",
+    "to": [
+      "pethoomie-instagram",
+      "safiyaakhtar-linkedin"
+    ],
+    "caption": "AI doesn't remember anything between chats. Every new session is a stranger who's never seen my code \ud83e\udee0\n\nSo I made the repo remember for it. AGENTS.md is the starting point. Then docs for architecture, business rules, database, security, design system, and a folder of decision records (the why, not just the what).\n\nCursor, Codex, Claude all read the same context.\n\nHonest bit: this only works if the docs stay updated. That's part of every feature now \ud83d\udcdd #buildinpublic #pethoomie",
+    "media_urls": [
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796138972/social/pethoomie/slide-1-1796138970.png"
+    ],
+    "brand": "pethoomie",
+    "pushed": {}
   }
 ]
