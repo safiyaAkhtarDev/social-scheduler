@@ -403,5 +403,19 @@
     ],
     "brand": "pethoomie",
     "pushed": {}
+  },
+  {
+    "name": "pethoomie-five-layers",
+    "at": "2026-12-06T15:30:00Z",
+    "to": [
+      "pethoomie-instagram",
+      "safiyaakhtar-linkedin"
+    ],
+    "caption": "Why my screens never talk to the database \ud83d\udc40\n\nPet Hoomie is built in 5 layers: View \u2192 ViewModel \u2192 Domain \u2192 Data \u2192 Supabase.\n\nScreens just draw. Hooks run each screen's logic. Domain holds the business rules. Only the Data layer is allowed to talk to Supabase.\n\nIt keeps AI-written code in its lane, and when something breaks I know which layer to look in \ud83e\udded #buildinpublic #pethoomie",
+    "media_urls": [
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796139812/social/pethoomie/slide-1-1796139809.png"
+    ],
+    "brand": "pethoomie",
+    "pushed": {}
   }
 ]
