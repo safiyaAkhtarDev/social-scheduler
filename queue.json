@@ -389,5 +389,19 @@
         "pushed_at": "2026-12-01T15:32:06.757614+00:00"
       }
     }
+  },
+  {
+    "name": "pethoomie-guardian-invite",
+    "at": "2026-12-05T15:30:00Z",
+    "to": [
+      "pethoomie-instagram",
+      "safiyaakhtar-linkedin"
+    ],
+    "caption": "Being invited doesn't make someone your pet's guardian \ud83d\udc36\n\nHere's how it works in Pet Hoomie: you send an invite, they get an email, open the link (no app download needed), sign in, and then they accept or decline. You can cancel the invite anytime.\n\nYou can also set a backup guardian and choose who's primary. They don't see each other's rank.\n\nAnd the server decides what's allowed, not a button on a screen \ud83d\udd12 #buildinpublic #pethoomie",
+    "media_urls": [
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796139752/social/pethoomie/slide-1-1796139749.png"
+    ],
+    "brand": "pethoomie",
+    "pushed": {}
   }
 ]
