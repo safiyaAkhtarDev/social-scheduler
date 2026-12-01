@@ -206,7 +206,13 @@
       "https://res.cloudinary.com/dnpicitu/image/upload/v1796039086/social/pethoomie/slide-08-1796039083.png"
     ],
     "brand": "pethoomie",
-    "pushed": {}
+    "pushed": {
+      "pethoomie-instagram": {
+        "buffer_post_id": "6b0ee7f68083b9c2f0821c16",
+        "status": "scheduled",
+        "pushed_at": "2026-12-01T15:29:56.880268+00:00"
+      }
+    }
   },
   {
     "name": "ph-ella-sitter-c1-li",
@@ -266,7 +272,13 @@
       "https://res.cloudinary.com/dnpicitu/image/upload/v1796039180/social/pethoomie/slide-08-1796039177.png"
     ],
     "brand": "pethoomie",
-    "pushed": {}
+    "pushed": {
+      "safiyaakhtar-linkedin": {
+        "buffer_post_id": "6b0ee7f854043d0d00068093",
+        "status": "scheduled",
+        "pushed_at": "2026-12-01T15:29:56.880268+00:00"
+      }
+    }
   },
   {
     "name": "ph-ella-sitter-c4-ig",
@@ -340,6 +352,17 @@
       "https://res.cloudinary.com/dnpicitu/image/upload/v1796138972/social/pethoomie/slide-1-1796138970.png"
     ],
     "brand": "pethoomie",
-    "pushed": {}
+    "pushed": {
+      "pethoomie-instagram": {
+        "buffer_post_id": "6b0ee7f554043d0d00067f47",
+        "status": "scheduled",
+        "pushed_at": "2026-12-01T15:29:56.880268+00:00"
+      },
+      "safiyaakhtar-linkedin": {
+        "buffer_post_id": "6b0ee7f7c4b03d54f504451a",
+        "status": "scheduled",
+        "pushed_at": "2026-12-01T15:29:56.880268+00:00"
+      }
+    }
   }
 ]
