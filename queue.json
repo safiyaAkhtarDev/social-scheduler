@@ -364,5 +364,19 @@
         "pushed_at": "2026-12-01T15:29:56.880268+00:00"
       }
     }
+  },
+  {
+    "name": "pethoomie-seven-steps",
+    "at": "2026-12-03T15:30:00Z",
+    "to": [
+      "pethoomie-instagram",
+      "safiyaakhtar-linkedin"
+    ],
+    "caption": "Every Pet Hoomie feature goes through the same 7 steps:\n1\ufe0f\u20e3 load context\n2\ufe0f\u20e3 understand requirements\n3\ufe0f\u20e3 make a plan\n4\ufe0f\u20e3 implement (yes, code is 4th \ud83d\ude04)\n5\ufe0f\u20e3 test and review\n6\ufe0f\u20e3 update the docs\n7\ufe0f\u20e3 commit\n\nAnd no AI setup is 100% perfect, so I still review it myself. Context + automatic checks + a human signing off \ud83d\ude4c #buildinpublic #pethoomie #pettech",
+    "media_urls": [
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796139113/social/pethoomie/slide-1-1796139110.png"
+    ],
+    "brand": "pethoomie",
+    "pushed": {}
   }
 ]
