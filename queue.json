@@ -131,7 +131,13 @@
       "https://res.cloudinary.com/dnpicitu/video/upload/v1795959281/social/tsa-airbnb-comment-link/tsa-airbnb-comment-link_2026-11-29_19-01-45-1795959256.mp4"
     ],
     "brand": "tsa-airbnb-comment-link",
-    "pushed": {},
+    "pushed": {
+      "thesafiyaakhtar-instagram": {
+        "buffer_post_id": "6b0e5160ea667602cb899ab0",
+        "status": "scheduled",
+        "pushed_at": "2026-12-01T04:47:27.821649+00:00"
+      }
+    },
     "title": "I run Rukiye Zara. 5 years in short-stays, 1,600+ guest reviews."
   },
   {
