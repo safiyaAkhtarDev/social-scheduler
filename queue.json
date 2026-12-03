@@ -427,6 +427,17 @@
       "https://res.cloudinary.com/dnpicitu/image/upload/v1796139812/social/pethoomie/slide-1-1796139809.png"
     ],
     "brand": "pethoomie",
-    "pushed": {}
+    "pushed": {
+      "pethoomie-instagram": {
+        "buffer_post_id": "6b11e100c42a27d9c337ab53",
+        "status": "scheduled",
+        "pushed_at": "2026-12-03T21:37:03.415857+00:00"
+      },
+      "safiyaakhtar-linkedin": {
+        "buffer_post_id": "6b11e100e5d10bc955e524da",
+        "status": "scheduled",
+        "pushed_at": "2026-12-03T21:37:03.415857+00:00"
+      }
+    }
   }
 ]
