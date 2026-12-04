@@ -475,7 +475,7 @@
       "thesafiyaakhtar-instagram": {
         "status": "blocked",
         "reason": "Buffer at 9/10, no room",
-        "attempted_at": "2026-12-04T11:59:36.483418+00:00"
+        "attempted_at": "2026-12-04T13:10:08.207938+00:00"
       }
     },
     "title": "A competitor tried to play games with us. So I gave them all the wrong info. \ud83c\udfad"
@@ -491,7 +491,13 @@
       "https://res.cloudinary.com/dnpicitu/video/upload/v1796389776/social/thesafiyaakhtar/tsa-year-review-pt2-final-1796389739.mp4"
     ],
     "brand": "thesafiyaakhtar",
-    "pushed": {},
+    "pushed": {
+      "thesafiyaakhtar-instagram": {
+        "status": "blocked",
+        "reason": "Buffer at 9/10, no room",
+        "attempted_at": "2026-12-04T13:10:08.207938+00:00"
+      }
+    },
     "title": "I got thrown out of my house. Here's where I ended up. \ud83c\udf34"
   }
 ]
