@@ -473,9 +473,9 @@
     "brand": "thesafiyaakhtar",
     "pushed": {
       "thesafiyaakhtar-instagram": {
-        "status": "blocked",
-        "reason": "Buffer at 9/10, no room",
-        "attempted_at": "2026-12-04T13:32:09.166686+00:00"
+        "buffer_post_id": "6b1318da1925655da3bc1505",
+        "status": "scheduled",
+        "pushed_at": "2026-12-04T19:47:38.009721+00:00"
       }
     },
     "title": "A competitor tried to play games with us. So I gave them all the wrong info. \ud83c\udfad"
