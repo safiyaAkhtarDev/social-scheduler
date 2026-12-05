@@ -493,9 +493,9 @@
     "brand": "thesafiyaakhtar",
     "pushed": {
       "thesafiyaakhtar-instagram": {
-        "status": "blocked",
-        "reason": "Buffer at 9/10, no room",
-        "attempted_at": "2026-12-04T13:32:09.166686+00:00"
+        "buffer_post_id": "6b13778eeaa13026b630adc6",
+        "status": "scheduled",
+        "pushed_at": "2026-12-05T02:31:41.529635+00:00"
       }
     },
     "title": "I got thrown out of my house. Here's where I ended up. \ud83c\udf34"
