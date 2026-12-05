@@ -252,7 +252,13 @@
       "https://res.cloudinary.com/dnpicitu/image/upload/v1796039149/social/pethoomie/slide-08-1796039146.png"
     ],
     "brand": "pethoomie",
-    "pushed": {}
+    "pushed": {
+      "pethoomie-instagram": {
+        "buffer_post_id": "6b14770b6f7991d6c5df2840",
+        "status": "scheduled",
+        "pushed_at": "2026-12-05T20:41:46.472570+00:00"
+      }
+    }
   },
   {
     "name": "ph-ella-sitter-c2-li",
