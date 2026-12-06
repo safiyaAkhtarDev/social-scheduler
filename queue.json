@@ -710,5 +710,22 @@
         "pushed_at": "2026-12-06T17:37:52.466340+00:00"
       }
     }
+  },
+  {
+    "name": "ph-guardianship-1b",
+    "at": "2026-12-26T04:30:00Z",
+    "to": [
+      "pethoomie-instagram"
+    ],
+    "caption": "\"If something happens to me, would you take my dog?\"\n\nYou've typed it in your head a hundred times. It feels too heavy for a Tuesday, so it waits for next week, after the trip, someday.\n\nAsk once. Get a real answer.\n\nWho's the person you've been meaning to ask?\n\nPet Hoomie is coming soon. Follow for the launch, or visit pethoomie.com.\n\n#pethoomie #petparents #petguardian #dogmom #catparents #petcare",
+    "media_urls": [
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578704/social/pethoomie/slide-01-1796578701.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578706/social/pethoomie/slide-02-1796578703.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578708/social/pethoomie/slide-03-1796578705.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578711/social/pethoomie/slide-04-1796578708.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578714/social/pethoomie/slide-05-1796578710.png"
+    ],
+    "brand": "pethoomie",
+    "pushed": {}
   }
 ]
