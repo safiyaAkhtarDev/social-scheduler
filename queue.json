@@ -636,5 +636,22 @@
     ],
     "brand": "pethoomie",
     "pushed": {}
+  },
+  {
+    "name": "ph-handbook-2b",
+    "at": "2026-12-30T00:30:00Z",
+    "to": [
+      "pethoomie-instagram"
+    ],
+    "caption": "Two pills, 8am. One with food, one without.\n\nEasy for you. A guess for anyone else.\n\nMeds, schedules and allergies belong somewhere your caregiver can read them, not only in your head.\n\nWho else knows your pet's routine?\n\nPet Hoomie is coming soon. Follow for the launch, or visit pethoomie.com.\n\n#pethoomie #petmeds #seniordog #petcare #petparents #petsitting #dogmom",
+    "media_urls": [
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578316/social/pethoomie/slide-01-1796578312.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578319/social/pethoomie/slide-02-1796578316.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578322/social/pethoomie/slide-03-1796578319.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578325/social/pethoomie/slide-04-1796578321.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578328/social/pethoomie/slide-05-1796578324.png"
+    ],
+    "brand": "pethoomie",
+    "pushed": {}
   }
 ]
