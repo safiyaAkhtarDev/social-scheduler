@@ -585,5 +585,22 @@
     ],
     "brand": "pethoomie",
     "pushed": {}
+  },
+  {
+    "name": "ph-guardianship-1a",
+    "at": "2026-12-26T20:30:00Z",
+    "to": [
+      "pethoomie-instagram"
+    ],
+    "caption": "Three days. One dog, alone in an apartment, while the owner was in the ICU and nobody knew who to call.\n\nNo one stopped caring. There just wasn't a name.\n\nPet Hoomie lets you name a guardian and have them accept, before it's ever urgent.\n\nWho would know to go to your pet?\n\nPet Hoomie is coming soon. Follow for the launch, or visit pethoomie.com.\n\n#pethoomie #petguardian #petparents #dogsofinstagram #petcare #dogmom",
+    "media_urls": [
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578104/social/pethoomie/slide-01-1796578100.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578105/social/pethoomie/slide-02-1796578103.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578108/social/pethoomie/slide-03-1796578105.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578110/social/pethoomie/slide-04-1796578107.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578114/social/pethoomie/slide-05-1796578110.png"
+    ],
+    "brand": "pethoomie",
+    "pushed": {}
   }
 ]
