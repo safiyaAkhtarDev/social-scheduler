@@ -727,5 +727,22 @@
     ],
     "brand": "pethoomie",
     "pushed": {}
+  },
+  {
+    "name": "ph-guardianship-1c",
+    "at": "2026-12-31T18:30:00Z",
+    "to": [
+      "pethoomie-instagram"
+    ],
+    "caption": "\"I'll take care of her.\"\n\nLovely to hear over dinner. But did they mean it, or were they being kind?\n\nA proper invitation gives them room to think, and gives you a clear answer.\n\nHas anyone ever promised this to you, or you to them?\n\nPet Hoomie is coming soon. Follow for the launch, or visit pethoomie.com.\n\n#pethoomie #petguardian #petparents #dogsofinstagram #dogmom #petcare",
+    "media_urls": [
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578751/social/pethoomie/slide-01-1796578747.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578753/social/pethoomie/slide-02-1796578750.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578757/social/pethoomie/slide-03-1796578752.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578759/social/pethoomie/slide-04-1796578756.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578762/social/pethoomie/slide-05-1796578758.png"
+    ],
+    "brand": "pethoomie",
+    "pushed": {}
   }
 ]
