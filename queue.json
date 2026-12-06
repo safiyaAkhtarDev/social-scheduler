@@ -670,5 +670,22 @@
     ],
     "brand": "pethoomie",
     "pushed": {}
+  },
+  {
+    "name": "ph-finance-3b",
+    "at": "2026-12-21T16:30:00Z",
+    "to": [
+      "pethoomie-instagram"
+    ],
+    "caption": "You put money aside for your pet. Does anyone know it exists?\n\nNote how much, where it is and how to access it through the proper channel, so the right person can find it. Never share passwords or PINs.\n\nMake it findable.\n\nPet Hoomie is coming soon. Follow for the launch, or visit pethoomie.com.\n\n#pethoomie #petbudget #petplanning #petparents #petcare #dogmom",
+    "media_urls": [
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578576/social/pethoomie/slide-01-1796578572.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578578/social/pethoomie/slide-02-1796578575.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578582/social/pethoomie/slide-03-1796578577.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578584/social/pethoomie/slide-04-1796578581.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578602/social/pethoomie/slide-05-1796578583.png"
+    ],
+    "brand": "pethoomie",
+    "pushed": {}
   }
 ]
