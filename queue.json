@@ -568,5 +568,22 @@
     ],
     "brand": "pethoomie",
     "pushed": {}
+  },
+  {
+    "name": "ph-guardianship-1d",
+    "at": "2026-12-23T20:30:00Z",
+    "to": [
+      "pethoomie-instagram"
+    ],
+    "caption": "Not every pet in a shelter was given up. Sometimes their person couldn't come back, and nobody had been named.\n\nYou can decide that part now: who takes your pet, and whether they've said yes.\n\nName your hoomie.\n\nPet Hoomie is coming soon. Follow for the launch, or visit pethoomie.com.\n\n#pethoomie #petguardian #adoptdontshop #petparents #petcare #dogsofinstagram",
+    "media_urls": [
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578015/social/pethoomie/slide-01-1796578011.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578018/social/pethoomie/slide-02-1796578014.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578021/social/pethoomie/slide-03-1796578017.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578023/social/pethoomie/slide-04-1796578020.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578025/social/pethoomie/slide-05-1796578022.png"
+    ],
+    "brand": "pethoomie",
+    "pushed": {}
   }
 ]
