@@ -521,6 +521,12 @@
       "https://res.cloudinary.com/dnpicitu/image/upload/v1796391117/social/pethoomie/slide-05-1796391114.png"
     ],
     "brand": "pethoomie",
-    "pushed": {}
+    "pushed": {
+      "pethoomie-instagram": {
+        "buffer_post_id": "6b1551231c202fc1dc849436",
+        "status": "scheduled",
+        "pushed_at": "2026-12-06T12:12:18.524039+00:00"
+      }
+    }
   }
 ]
