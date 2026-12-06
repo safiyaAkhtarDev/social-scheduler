@@ -602,5 +602,22 @@
     ],
     "brand": "pethoomie",
     "pushed": {}
+  },
+  {
+    "name": "ph-handbook-2d",
+    "at": "2026-12-12T15:30:00Z",
+    "to": [
+      "pethoomie-instagram"
+    ],
+    "caption": "It's an emergency and the person with your pet is asking for the vet's name. You aren't picking up.\n\nVet contact, emergency numbers and medical info should already be with the people you trust.\n\nHave it ready before you need it. Could your sitter name your vet right now?\n\nPet Hoomie is coming soon. Follow for the launch, or visit pethoomie.com.\n\n#pethoomie #vetvisit #petemergency #petcare #petparents #petsitting #dogmom",
+    "media_urls": [
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578205/social/pethoomie/slide-01-1796578200.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578207/social/pethoomie/slide-02-1796578204.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578212/social/pethoomie/slide-03-1796578208.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578215/social/pethoomie/slide-04-1796578212.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578220/social/pethoomie/slide-05-1796578216.png"
+    ],
+    "brand": "pethoomie",
+    "pushed": {}
   }
 ]
