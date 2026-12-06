@@ -653,5 +653,22 @@
     ],
     "brand": "pethoomie",
     "pushed": {}
+  },
+  {
+    "name": "ph-finance-3a",
+    "at": "2027-01-02T05:30:00Z",
+    "to": [
+      "pethoomie-instagram"
+    ],
+    "caption": "A yes to your pet is also a yes to the bills.\n\nFood alone for a large dog can run $150+ a month, before vet visits, medication or grooming. Costs vary by country and pet.\n\nWrite down what you've set aside, so your guardian isn't blindsided.\n\nHave you talked money with yours?\n\nPet Hoomie is coming soon. Follow for the launch, or visit pethoomie.com.\n\n#pethoomie #petbudget #petcosts #petparents #petcare #dogmom",
+    "media_urls": [
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578525/social/pethoomie/slide-01-1796578522.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578528/social/pethoomie/slide-02-1796578525.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578531/social/pethoomie/slide-03-1796578527.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578533/social/pethoomie/slide-04-1796578530.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796578536/social/pethoomie/slide-05-1796578532.png"
+    ],
+    "brand": "pethoomie",
+    "pushed": {}
   }
 ]
