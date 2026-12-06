@@ -551,5 +551,22 @@
     ],
     "brand": "pethoomie",
     "pushed": {}
+  },
+  {
+    "name": "ph-guardianship-1e",
+    "at": "2026-12-17T20:30:00Z",
+    "to": [
+      "pethoomie-instagram"
+    ],
+    "caption": "Just you and your pet at home? Then you've probably had the thought at a boarding gate: if I don't make it back tonight, who opens the door?\n\nName a primary guardian and a backup, so there's always someone.\n\nSolo pet parents, who's yours?\n\nPet Hoomie is coming soon. Follow for the launch, or visit pethoomie.com.\n\n#pethoomie #solopetparent #petparents #dogmom #catmom #worktravel #petcare",
+    "media_urls": [
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796577929/social/pethoomie/slide-01-1796577925.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796577931/social/pethoomie/slide-02-1796577929.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796577934/social/pethoomie/slide-03-1796577930.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796577937/social/pethoomie/slide-04-1796577933.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796577939/social/pethoomie/slide-05-1796577936.png"
+    ],
+    "brand": "pethoomie",
+    "pushed": {}
   }
 ]
