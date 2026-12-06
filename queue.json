@@ -232,7 +232,13 @@
       "https://res.cloudinary.com/dnpicitu/image/upload/v1796039117/social/pethoomie/slide-08-1796039113.png"
     ],
     "brand": "pethoomie",
-    "pushed": {}
+    "pushed": {
+      "safiyaakhtar-linkedin": {
+        "buffer_post_id": "6b159a401c3199c0f2b5cf2e",
+        "status": "scheduled",
+        "pushed_at": "2026-12-06T17:24:14.392862+00:00"
+      }
+    }
   },
   {
     "name": "ph-ella-sitter-c2-ig",
