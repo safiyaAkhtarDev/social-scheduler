@@ -810,5 +810,22 @@
     ],
     "brand": "pethoomie",
     "pushed": {}
+  },
+  {
+    "name": "ph-finance-3d-agy",
+    "at": "2026-12-19T03:30:00Z",
+    "to": [
+      "pethoomie-instagram"
+    ],
+    "caption": "Your guardian loves your pet. That part isn\u2019t the problem.\n\nThe problem is what happens when an emergency vet visit costs $3,000, or ongoing medication and special food add up every month \u2014 and the person stepping in has no idea what you\u2019ve set aside.\n\nDocumenting your pet\u2019s care budget shouldn\u2019t feel awkward or complicated. With Pet Hoomie, you can name your guardian and share your pet\u2019s file \u2014 including what you\u2019ve set aside for their care \u2014 so they know the plan exists.\n\nEvery pet needs a hoomie. \ud83d\udc3e\nFollow @pethoomie for the launch \u2014 pethoomie.com\n\n#PetHoomie #PetCarePlan #PetGuardian #PetParenting #PetFinance #EmergencyVetFund #DogMom #ResponsiblePetOwner",
+    "media_urls": [
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796619475/social/pethoomie/slide-01-1796619471.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796619478/social/pethoomie/slide-02-1796619475.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796619484/social/pethoomie/slide-03-1796619478.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796619487/social/pethoomie/slide-04-1796619483.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796619498/social/pethoomie/slide-05-1796619486.png"
+    ],
+    "brand": "pethoomie",
+    "pushed": {}
   }
 ]
