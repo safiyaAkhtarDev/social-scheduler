@@ -17,7 +17,18 @@
       "https://res.cloudinary.com/dnpicitu/image/upload/v1795938174/social/rukiyezara/slide-07-1795938172.png"
     ],
     "brand": "rukiyezara",
-    "pushed": {}
+    "pushed": {
+      "thesafiyaakhtar-instagram": {
+        "buffer_post_id": "6b161caa33eb5c4cdc64b109",
+        "status": "scheduled",
+        "pushed_at": "2026-12-07T02:40:41.948073+00:00"
+      },
+      "rukiyezara-linkedin": {
+        "buffer_post_id": "6b161cac214dac02092fb5bc",
+        "status": "scheduled",
+        "pushed_at": "2026-12-07T02:40:41.948073+00:00"
+      }
+    }
   },
   {
     "name": "rz-list-stay-c2",
@@ -550,7 +561,13 @@
       "https://res.cloudinary.com/dnpicitu/image/upload/v1796577833/social/pethoomie/slide-05-1796577828.png"
     ],
     "brand": "pethoomie",
-    "pushed": {}
+    "pushed": {
+      "pethoomie-instagram": {
+        "buffer_post_id": "6b161cadc706e62d5623d0b6",
+        "status": "scheduled",
+        "pushed_at": "2026-12-07T02:40:41.948073+00:00"
+      }
+    }
   },
   {
     "name": "ph-guardianship-1e",
