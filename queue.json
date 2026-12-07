@@ -793,5 +793,22 @@
     ],
     "brand": "rukiyezara",
     "pushed": {}
+  },
+  {
+    "name": "ph-finance-3e-agy",
+    "at": "2026-12-13T02:30:00Z",
+    "to": [
+      "pethoomie-instagram"
+    ],
+    "caption": "You picked a trusted guardian. You wrote down the feeding routine, the vet clinic, and every little quirk.\n\nBut there is one question most pet plans leave out: how does it all get paid for?\n\nFood, monthly preventatives, routine checkups, and surprise vet visits add up fast. Asking someone you love to step in for your pet shouldn't mean asking them to quietly absorb the cost.\n\nWe're building Pet Hoomie so you can add financial preparedness \u2014 your care budget, insurance info, and dedicated care fund notes \u2014 right alongside your pet's care handbook and guardian plan.\n\nBecause a plan isn't a plan without the money part.\n\nLearn more at pethoomie.com and follow @pethoomie for the launch.\n\n#PetHoomie #PetGuardianship #PetCarePlan #PetParents #PetFinance #ResponsiblePetOwnership #DogParents #PetPreparedness",
+    "media_urls": [
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796619400/social/pethoomie/slide-01-1796619396.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796619402/social/pethoomie/slide-02-1796619399.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796619406/social/pethoomie/slide-03-1796619402.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796619409/social/pethoomie/slide-04-1796619406.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796619412/social/pethoomie/slide-05-1796619408.png"
+    ],
+    "brand": "pethoomie",
+    "pushed": {}
   }
 ]
