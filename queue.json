@@ -861,5 +861,22 @@
     ],
     "brand": "pethoomie",
     "pushed": {}
+  },
+  {
+    "name": "ph-coparent-4b-agy",
+    "at": "2026-12-24T20:30:00Z",
+    "to": [
+      "pethoomie-instagram"
+    ],
+    "caption": "You shared a dog. Then you split up.\n\nNow one of you has the vet records, the other has the vaccination card \u2014 and neither of you has the full picture.\n\nRelationships end, but your pet still needs both halves of her care in one place. Pet Hoomie keeps her vet info, vaccinations, daily routine, and primary + backup guardian details together, so whoever's caring for her has what they need.\n\nFollow @pethoomie for the launch \u00b7 pethoomie.com\n\n#pethoomie #petcare #dogcoparenting #petparent #dogsofinstagram #petplanning #everypetneedsahoomie",
+    "media_urls": [
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796712258/social/pethoomie/slide-01-1796712256.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796712260/social/pethoomie/slide-02-1796712258.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796712263/social/pethoomie/slide-03-1796712261.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796712265/social/pethoomie/slide-04-1796712264.png",
+      "https://res.cloudinary.com/dnpicitu/image/upload/v1796712268/social/pethoomie/slide-05-1796712266.png"
+    ],
+    "brand": "pethoomie",
+    "pushed": {}
   }
 ]
