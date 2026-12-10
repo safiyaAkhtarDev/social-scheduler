@@ -641,7 +641,13 @@
       "https://res.cloudinary.com/dnpicitu/image/upload/v1796578220/social/pethoomie/slide-05-1796578216.png"
     ],
     "brand": "pethoomie",
-    "pushed": {}
+    "pushed": {
+      "pethoomie-instagram": {
+        "buffer_post_id": "6b1a3d5bdaef79825d7e9d8e",
+        "status": "scheduled",
+        "pushed_at": "2026-12-10T05:49:14.275399+00:00"
+      }
+    }
   },
   {
     "name": "ph-handbook-2c",
@@ -815,7 +821,13 @@
       "https://res.cloudinary.com/dnpicitu/image/upload/v1796619412/social/pethoomie/slide-05-1796619408.png"
     ],
     "brand": "pethoomie",
-    "pushed": {}
+    "pushed": {
+      "pethoomie-instagram": {
+        "buffer_post_id": "6b1a3d5ceaf8fcd7aca8b662",
+        "status": "scheduled",
+        "pushed_at": "2026-12-10T05:49:14.275399+00:00"
+      }
+    }
   },
   {
     "name": "ph-finance-3d-agy",
