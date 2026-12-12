@@ -48,7 +48,18 @@
       "https://res.cloudinary.com/dnpicitu/image/upload/v1795938210/social/rukiyezara/slide-07-1795938207.png"
     ],
     "brand": "rukiyezara",
-    "pushed": {}
+    "pushed": {
+      "thesafiyaakhtar-instagram": {
+        "buffer_post_id": "6b1ce273f30f22d706ab4683",
+        "status": "scheduled",
+        "pushed_at": "2026-12-12T05:58:10.889499+00:00"
+      },
+      "rukiyezara-linkedin": {
+        "buffer_post_id": "6b1ce275e4127730e1436592",
+        "status": "scheduled",
+        "pushed_at": "2026-12-12T05:58:10.889499+00:00"
+      }
+    }
   },
   {
     "name": "rz-list-stay-c3",
